@@ -1,0 +1,10 @@
+# 검증 산출물·스크린샷(자동 생성)
+screens/
+*.zip
+
+# 의존성·로그·임시 파일
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+*.tmp

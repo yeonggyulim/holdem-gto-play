@@ -1,0 +1,14 @@
+{
+  "name": "holdem-gto-play",
+  "version": "1.0.0",
+  "private": true,
+  "description": "홀덤 GTO 플레이 — 6-Max 100bb GTO 스타일 AI 대결·실시간 피드백 웹 트레이너 (단일 HTML, 오프라인 PWA, 외부 의존성 0)",
+  "scripts": {
+    "test": "node --test test/engine.test.js",
+    "build": "node build.js",
+    "build:prod": "node build.js https://holdem-gto-play.netlify.app",
+    "icons": "node tools/make_icons.js",
+    "test:browser": "node test/browser-check.js",
+    "serve": "python3 -m http.server 4173 --directory dist"
+  }
+}
