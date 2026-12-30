@@ -1,0 +1,19 @@
+{
+  "name": "홀덤 GTO 플레이 — AI 대결·실시간 피드백",
+  "short_name": "GTO 홀덤",
+  "description": "6맥스 100bb 텍사스 홀덤을 GTO 스타일 AI와 겨루고 매 결정 즉시 GTO 피드백을 받는 100% 오프라인 웹 트레이너.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070c15",
+  "theme_color": "#0a1019",
+  "categories": ["games", "education"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
